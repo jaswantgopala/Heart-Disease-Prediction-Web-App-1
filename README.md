@@ -33,7 +33,7 @@ pip install streamlit pandas scikit-learn joblib
 
 3. Run the app
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 ## 📁 Files
